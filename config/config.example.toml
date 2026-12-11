@@ -1,0 +1,23 @@
+# Risk Miner: przykładowa konfiguracja. Skopiuj do config/config.toml i uzupełnij.
+# Zmiana modelu nie wymaga zmian w kodzie: wystarczy zmienić [model].
+
+[model]
+# provider: "none" (tylko reguły, bez modelu językowego), "openai_compatible" (dowolne API zgodne z OpenAI:
+# lokalny Ollama/vLLM, Mistral, Azure OpenAI w UE itp.) albo "anthropic".
+provider = "none"
+name = ""
+base_url = ""
+# Klucz NIE trafia do pliku. Podaj nazwę zmiennej środowiskowej, z której go czytamy.
+api_key_env = "RISKMINER_API_KEY"
+# Gdzie przetwarzane są dane przy tej konfiguracji (wyświetlane w UI): "lokalnie" | "UE" | "poza UE"
+data_location = "lokalnie"
+
+[data]
+db_path = "data/riskminer.sqlite"
+cache_dir = "data/raw"
+sector = "wodkan"
+
+[ingest]
+# domyślny zakres pobierania ogłoszeń BZP
+date_from = "2025-03-03"
+date_to = "2025-03-07"

@@ -1,0 +1,89 @@
+{
+  "_opis": "Katalog STARTOWY dla sektora drogowego: przykład, że nowy sektor to dwa pliki JSON (sektor + katalog), bez zmian w kodzie. Wspólne kategorie skopiowane z wod-kan, trzy kategorie drogowe dodane.",
+  "categories": [
+    {
+      "code": "ROB_DODATKOWE",
+      "name": "Roboty dodatkowe lub zamienne",
+      "description": "Prace nieujęte w dokumentacji lub przedmiarze, konieczne do wykonania przedmiotu umowy.",
+      "keywords": "robót dodatkowych|roboty dodatkowe|robót zamiennych|roboty zamienne|nieujęt|nie uwzględniał|nie przewidzian|zamówienie dodatkowe",
+      "mitigations": "Weryfikacja przedmiaru przez niezależnego projektanta przed ogłoszeniem; rezerwa na roboty nieprzewidziane 5–10% wartości; w umowie tryb wyceny robót dodatkowych według cen jednostkowych z kosztorysu ofertowego."
+    },
+    {
+      "code": "DOKUMENTACJA",
+      "name": "Błędy lub braki dokumentacji projektowej",
+      "description": "Wady projektu, przedmiaru, rozbieżności z warunkami terenowymi.",
+      "keywords": "błęd|projekt nie|dokumentacji projektowej|kolizj|rozbieżnoś|przeprojektowan|aktualizacj projektu|zmiana projektu",
+      "mitigations": "Sprawdzenie dokumentacji (weryfikacja branżowa) i inwentaryzacja uzbrojenia przed przetargiem; w umowie z projektantem kary za wady dokumentacji."
+    },
+    {
+      "code": "POGODA",
+      "name": "Warunki atmosferyczne",
+      "description": "Opady, mróz, powódź uniemożliwiające prowadzenie robót.",
+      "keywords": "atmosferyczn|pogod|opad|mróz|ujemn|powód|deszcz",
+      "mitigations": "Harmonogram z buforem na okres zimowy; w umowie definicja niekorzystnych warunków atmosferycznych z progami (np. dane IMGW)."
+    },
+    {
+      "code": "WALORYZACJA",
+      "name": "Wzrost cen i waloryzacja wynagrodzenia",
+      "description": "Zmiana cen materiałów i robocizny, klauzula waloryzacyjna.",
+      "keywords": "waloryzac|wzrost cen|zmian cen|art. 439|inflacj|wskaźnik cen|minimalnego wynagrodzenia",
+      "mitigations": "Klauzula waloryzacyjna z jasnym wskaźnikiem GUS i limitem; kosztorys inwestorski aktualizowany tuż przed ogłoszeniem."
+    },
+    {
+      "code": "TERMIN",
+      "name": "Przedłużenie terminu realizacji",
+      "description": "Zmiana terminu wykonania umowy.",
+      "keywords": "przedłużen|zmiana terminu|termin wykonania|termin realizacji|wydłużeni|przesunięci",
+      "mitigations": "Realistyczny harmonogram oparty na podobnych umowach; kamienie milowe z karami umownymi; bufor czasowy w projekcie dofinansowania."
+    },
+    {
+      "code": "ZAKRES_ZMNIEJSZ",
+      "name": "Ograniczenie lub zmiana zakresu",
+      "description": "Rezygnacja z części robót, zmniejszenie zakresu, zmiana technologii.",
+      "keywords": "rezygnac|zmniejszeni|ograniczeni|zaniechan|zmiana technologii|zmiana materiał|ograniczenie zakresu",
+      "mitigations": "W umowie prawo opcji i zasady rozliczania robót zaniechanych; wycena kosztorysowa zamiast ryczałtu przy niepewnym zakresie."
+    },
+    {
+      "code": "WYKONAWCA",
+      "name": "Problemy po stronie wykonawcy",
+      "description": "Opóźnienia wykonawcy, kary umowne, odstąpienie, upadłość, zmiana podwykonawcy.",
+      "keywords": "kar umown|kary umown|odstąpi|upadłoś|niewykonani|nienależyt|zwłok|podwykonawc",
+      "mitigations": "Weryfikacja doświadczenia i sytuacji finansowej wykonawcy; zabezpieczenie należytego wykonania; kary za zwłokę w kamieniach milowych."
+    },
+    {
+      "code": "KOSZT",
+      "name": "Przekroczenie wartości umowy",
+      "description": "Wypłacone wynagrodzenie wyższe niż wartość umowy (skutek, liczony z ogłoszenia o wykonaniu).",
+      "keywords": "",
+      "mitigations": "Rezerwa budżetowa zgodna z rozkładem odchyleń w podobnych umowach; kontrola zmian umowy przez komitet sterujący."
+    },
+    {
+      "code": "JAKOSC_DANYCH",
+      "name": "Podejrzany błąd w danych źródłowych",
+      "description": "Wartości w ogłoszeniu wewnętrznie sprzeczne albo nieprawdopodobne; wymagają weryfikacji przed użyciem w analizie.",
+      "keywords": "",
+      "mitigations": "Weryfikacja u zamawiającego albo w dokumentach źródłowych; wyłączenie z prognoz do czasu weryfikacji."
+    },
+    {
+      "code": "KOLIZJE_SIECI",
+      "name": "Kolizje z sieciami uzbrojenia terenu",
+      "description": "Nieujawnione lub błędnie zinwentaryzowane sieci (gaz, energetyka, telekomunikacja, wod-kan) wymagające przebudowy.",
+      "keywords": "kolizj|przebudowa sieci|usunięcie kolizji|niezinwentaryzowan|uzbrojeni|gestor",
+      "mitigations": "Inwentaryzacja i uzgodnienia z gestorami sieci przed przetargiem; w umowie ceny jednostkowe za przebudowę kolizji i tryb ich zlecania."
+    },
+    {
+      "code": "ZRID_WYKUP",
+      "name": "Decyzja ZRID i wykup nieruchomości",
+      "description": "Opóźnienia decyzji o zezwoleniu na realizację inwestycji drogowej, wywłaszczenia, odszkodowania.",
+      "keywords": "zrid|zezwoleni na realizacj|wywłaszcz|wykup|odszkodowa|dysponowani nieruchomo|przejęci gruntów",
+      "mitigations": "Uzyskanie ZRID i dysponowania gruntem przed ogłoszeniem; w umowie przedłużenie terminu o czas oczekiwania na decyzję."
+    },
+    {
+      "code": "ORGANIZACJA_RUCHU",
+      "name": "Organizacja ruchu i utrzymanie przejezdności",
+      "description": "Zmiany projektu organizacji ruchu, objazdy, prace etapowane pod ruchem.",
+      "keywords": "organizacji ruchu|objazd|pod ruchem|tymczasow|zajęci pasa|przejezdno",
+      "mitigations": "Zatwierdzony projekt organizacji ruchu na czas budowy przed przetargiem; w umowie etapowanie i koszty objazdów."
+    }
+  ]
+}

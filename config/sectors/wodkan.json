@@ -1,0 +1,101 @@
+{
+  "code": "wodkan",
+  "name": "Wodociągi i kanalizacja",
+  "cpv_prefixes": [
+    "45231300",
+    "45232100",
+    "45232150",
+    "45232151",
+    "45232152",
+    "45232400",
+    "45232410",
+    "45232411",
+    "45232420",
+    "45232421",
+    "45232423",
+    "45232430",
+    "45232440",
+    "45252100",
+    "45252127",
+    "45252200",
+    "45332200",
+    "45332300"
+  ],
+  "keywords": [
+    "kanalizac",
+    "wodociąg",
+    "oczyszczalni",
+    "sieci wodno",
+    "sieci kanalizacyjnej",
+    "stacji uzdatniania",
+    "przepompowni"
+  ],
+  "features": [
+    "dlugosc_sieci_km",
+    "rlm",
+    "typ_obiektu",
+    "wartosc_umowy",
+    "okres_realizacji_mies"
+  ],
+  "core_keywords": [
+    "kanaliz",
+    "wodociąg",
+    "wodno-kan",
+    "wod-kan",
+    "ściek",
+    "oczyszczal",
+    "uzdatn",
+    "przepomp",
+    "sieci wod",
+    "ujęci",
+    "zbiornik retenc",
+    "studni",
+    "hydrofor"
+  ],
+  "exclude_keywords": [
+    "utrzymani",
+    "konserwac",
+    "czyszczeni",
+    "eksploatac"
+  ],
+  "building_keywords": [
+    "szkoł",
+    "przedszkol",
+    "żłob",
+    "budynk",
+    "sali gimnast",
+    "hali ",
+    "termomodern",
+    "boisk"
+  ],
+  "context_keywords": [
+    "drog",
+    "dróg",
+    "ulic",
+    "ul. ",
+    "chodnik",
+    "nawierzchn",
+    "parking",
+    "rond",
+    "skrzyżowan",
+    "budynk",
+    "szkoł",
+    "przedszkol",
+    "fundament",
+    "hali ",
+    "boisk"
+  ],
+  "strong_keywords": [
+    "wodociąg",
+    "sanitarn",
+    "ściek",
+    "oczyszczal",
+    "uzdatn",
+    "przepomp",
+    "wodno-kan",
+    "wod-kan",
+    "ujęci",
+    "hydrofor",
+    "studni"
+  ]
+}

@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Risk Miner</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root { --ink: #1c2430; --muted: #5b6675; --accent: #c0392b; --line: #e3e7ec; --soft: #f5f7f9; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: var(--ink); background: #fff; }
+  .s { width: 1280px; height: 720px; padding: 56px 72px; position: relative; page-break-after: always; overflow: hidden; }
+  .s:last-child { page-break-after: auto; }
+  h1 { font-size: 54px; margin: 0 0 18px; letter-spacing: -0.5px; }
+  h2 { font-size: 34px; margin: 0 0 24px; letter-spacing: -0.3px; }
+  p, li { font-size: 22px; line-height: 1.45; }
+  .muted { color: var(--muted); }
+  .num { font-size: 120px; font-weight: 700; color: var(--accent); line-height: 1; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin-top: 18px; }
+  .kpi { background: var(--soft); border-radius: 12px; padding: 18px 20px; }
+  .kpi b { display: block; font-size: 38px; }
+  .kpi span { font-size: 16px; color: var(--muted); }
+  img { max-width: 100%; border: 1px solid var(--line); border-radius: 8px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; }
+  .foot { position: absolute; bottom: 22px; left: 72px; right: 72px; font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; }
+  .flow { display: flex; gap: 10px; align-items: stretch; margin: 10px 0 24px; }
+  .flow div { flex: 1; background: var(--soft); border-radius: 10px; padding: 14px; font-size: 17px; line-height: 1.35; }
+  .flow div b { display: block; font-size: 19px; margin-bottom: 4px; }
+  .tag { display: inline-block; font-size: 14px; padding: 2px 8px; border-radius: 6px; background: #eef1f4; margin-right: 6px; }
+  table { border-collapse: collapse; width: 100%; font-size: 18px; }
+  td, th { border-bottom: 1px solid var(--line); padding: 8px 6px; text-align: left; vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  code { font-size: 17px; background: var(--soft); padding: 2px 6px; border-radius: 5px; }
+</style>
+</head>
+<body>
+
+<section class="s">
+  <p class="muted" style="font-size:18px;margin:0 0 70px">HackNation 2026 · zadanie 02 RISK MINER (MFiPR)</p>
+  <h1>Risk Miner</h1>
+  <p style="font-size:30px;max-width:1000px;margin-top:0">Pamięć instytucjonalna inwestycji wod-kan: z tysięcy publicznych ogłoszeń o zmianach i wykonaniu umów do oceny ryzyka nowej inwestycji, z dowodem, że ta ocena trafia.</p>
+  <div style="display:flex;gap:40px;align-items:flex-end;margin-top:60px">
+    <div class="num">3,1×</div>
+    <p style="max-width:640px;margin:0 0 12px">częściej po terminie kończyły się umowy, które system ocenił najwyżej w dniu podpisania, niż te ocenione najniżej. Test na <b>2607</b> zakończonych umowach z BZP.</p>
+  </div>
+  <div class="foot"><span>Risk Miner · działa lokalnie, bez klucza API</span><span>1/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Problem: wiedza jest w ogłoszeniach, ale nikt jej nie liczy</h2>
+  <ul>
+    <li>Każda inwestycja publiczna zostawia ślad w BZP: aneksy (art. 455 Pzp), przyczyny zmian, a na końcu ogłoszenie o wykonaniu z kwotą wypłaconą i odpowiedzią „czy w terminie”.</li>
+    <li>Planujący nową inwestycję nie widzi tej historii. Harmonogram i kosztorys powstają z doświadczenia jednej osoby, nie z tysięcy podobnych umów.</li>
+    <li>W danych z 18 miesięcy <b>32% inwestycji wod-kan</b> skończyło się po pierwotnym terminie, a co czwarta (25%) przekroczyła wartość umowy.</li>
+  </ul>
+  <p class="muted">Cel zadania: baza przypadków ze źródłami, kontrola eksperta i analiza nowej inwestycji z przedziałami i liczebnością próby.</p>
+  <div class="foot"><span>Źródło liczb: ogłoszenia BZP o wykonaniu umów I 2024–VI 2025, sektor wod-kan</span><span>2/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Jak to działa: od ogłoszenia do rekomendacji</h2>
+  <div class="flow">
+    <div><b>1. Pobiera</b>API e-Zamówień (BZP) i TED, pliki .xls/.csv projektów, PDF i DOCX. Powtarzalnie, z logiem zapytań.</div>
+    <div><b>2. Łączy</b>projekt → postępowanie → ogłoszenia → umowa → zmiany → wykonanie. Każde powiązanie ma pewność i podstawę.</div>
+    <div><b>3. Wydobywa</b>koszt i termin z sekcji V, przyczyny zmian jako zdarzenia z katalogu z cytatem i numerem punktu.</div>
+    <div><b>4. Ekspert</b>zatwierdza, poprawia, odrzuca, oznacza wzorce. Historia decyzji, katalog edytowany bez kodu.</div>
+    <div><b>5. Doradza</b>nowa inwestycja: podobne umowy, ryzyko z wyjaśnieniem, harmonogram, rezerwa, zapisy umowne.</div>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>6080</b><span>umów z CPV wod-kan pobranych automatycznie</span></div>
+    <div class="kpi"><b>2724</b><span>inwestycji wod-kan po odsianiu dróg, szkół i usług</span></div>
+    <div class="kpi"><b>2176</b><span>zdarzeń ryzyka z cytatem i numerem ogłoszenia</span></div>
+    <div class="kpi"><b>161</b><span>alertów dla umów w toku (monitorowanie)</span></div>
+  </div>
+  <p class="muted" style="margin-top:22px">Każda liczba w interfejsie ma oznaczenie: <span class="tag">dane źródłowe</span><span class="tag">obliczenie</span><span class="tag">wniosek modelu</span></p>
+  <div class="foot"><span>Python, SQLite, Streamlit · nowy sektor = dwa pliki JSON</span><span>3/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Dowód na historii: czy flaga z dnia podpisania trafia?</h2>
+  <div class="two" style="grid-template-columns:1.35fr 1fr">
+    <div>
+      <img src="../img/dowod-kalibracja.png" alt="Wykres kalibracji" style="margin-top:8px">
+    </div>
+    <div>
+      <p style="margin-top:0">Każdą z <b>2607</b> zakończonych umów oceniamy tylko na tym, co było wiadomo przy podpisaniu: wartość, tempo wydatków, UE, „zaprojektuj i wybuduj”, zamawiający, zakres. Model <b>nie widział tej umowy ani umów jej zamawiającego</b>.</p>
+      <table>
+        <tr><th>Piątka według oceny</th><th>przewidziane</th><th>faktycznie</th></tr>
+        <tr><td>1 (najniższa)</td><td>16%</td><td>15%</td></tr>
+        <tr><td>3</td><td>32%</td><td>32%</td></tr>
+        <tr><td>5 (najwyższa)</td><td>50%</td><td><b>47%</b></td></tr>
+      </table>
+      <p class="muted" style="font-size:18px">AUC 0,65 (90%: 0,64–0,67). Wariant ściśle czasowy (tylko wyniki znane przed podpisaniem): 1084 umowy, AUC 0,65, flagowani 31% po terminie wobec 20%.</p>
+    </div>
+  </div>
+  <div class="foot"><span>Fakt: pkt 5.3 ogłoszenia o wykonaniu umowy („czy wykonano w pierwotnym terminie”)</span><span>4/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Każda ocena ma przypadek i źródło</h2>
+  <img src="../img/dowod-przypadek.png" alt="Przypadek pokazowy" style="max-height:520px">
+  <div class="foot"><span>Ocena w dniu podpisania → cytaty z ogłoszeń o zmianie i wykonaniu → oś czasu z linkami do BZP</span><span>5/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Nowa inwestycja: z opisu albo z PFU w PDF</h2>
+  <img src="../img/nowa-dokument.png" alt="Zagadnienia z dokumentu" style="max-height:200px;margin-bottom:16px">
+  <img src="../img/nowa-plan.png" alt="Ocena harmonogramu" style="max-height:330px">
+  <div class="foot"><span>Plan 6 mln zł w 10 mies.: krótszy niż u 3/4 podobnych umów, n = 672, czas zalecany 17 mies.</span><span>6/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Rekomendacje i propozycje zapisów umownych z podstawą</h2>
+  <img src="../img/nowa-zapisy.png" alt="Propozycje zapisów umownych" style="max-height:540px">
+  <div class="foot"><span>Zapisy z liczb (termin, kamienie milowe, rezerwa) i z katalogu eksperckiego dla flag z grupy porównawczej</span><span>7/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Ekspert ma ostatnie słowo, a pełny łańcuch przypadku jest widoczny</h2>
+  <img src="../img/przypadek-lancuch.png" alt="Łańcuch przypadku" style="width:100%;height:300px;object-fit:cover;object-position:top">
+  <img src="../img/ekspert.png" alt="Panel eksperta" style="width:100%;height:150px;object-fit:cover;object-position:0 12%;margin-top:14px">
+  <p class="muted" style="font-size:18px;margin-top:10px">Wnioski reguł i modelu (oznaczone, z cytatem i uzasadnieniem) czekają na decyzję: zatwierdź, popraw, odrzuć albo oznacz jako wzorcowe. Wzorce wracają do kolejnych analiz. Historia: kto, kiedy, z czego na co.</p>
+  <div class="foot"><span>Panel eksperta · Baza przypadków</span><span>8/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Monitorowanie, modułowość, wdrażalność</h2>
+  <img src="../img/monitor.png" alt="Monitorowanie umów w toku" style="width:100%;height:250px;object-fit:cover;object-position:top">
+  <div class="two" style="margin-top:14px">
+    <ul style="margin:0">
+      <li style="font-size:20px"><b>Umowy w toku:</b> nowe ogłoszenie o zmianie → alert z istotnością, kwotą i numerem ogłoszenia (161 alertów, 107 wysokich).</li>
+      <li style="font-size:20px"><b>Nowy sektor bez kodu:</b> plik sektora i katalog zdarzeń. Przykład: drogi, 117 umów z BZP od ręki.</li>
+    </ul>
+    <ul style="margin:0">
+      <li style="font-size:20px"><b>Bez dostawcy:</b> publiczne API bez klucza, przetwarzanie lokalne, open source, eksport wszystkich rekordów do CSV i JSON.</li>
+      <li style="font-size:20px"><b>Uczciwa niepewność:</b> n przy każdej liczbie, przedziały z bootstrapu, „za mało przypadków” zamiast pięknej liczby.</li>
+    </ul>
+  </div>
+  <div class="foot"><span>Architektura i model danych: docs/ARCHITEKTURA.md</span><span>9/10</span></div>
+</section>
+
+<section class="s">
+  <h2>Co działa dziś i jak to uruchomić</h2>
+  <table>
+    <tr><th style="width:50%">Działa (pokazane na danych)</th><th>Zaprojektowane, nie zbudowane</th></tr>
+    <tr><td>BZP + TED, import .xls/.xlsx/.csv z wykazaniem błędów, dopasowanie z pewnością</td><td>OCR skanów (strony bez tekstu są wykrywane i zgłaszane)</td></tr>
+    <tr><td>PDF z warstwą tekstową (strona) i DOCX (akapit) → zdarzenia z cytatem</td><td>Model językowy w analizie nowej inwestycji (dziś: lokalny model proponuje kategorie zmian, ekspert decyduje)</td></tr>
+    <tr><td>Panel eksperta, wzorce, historia decyzji, drugi sektor</td><td>Wczytanie pakietu MFiPR (loader gotowy, pakiet niewidziany)</td></tr>
+    <tr><td>Dowód na historii, nowa inwestycja, monitorowanie, eksport</td><td>Wdrożenie online dla wielu użytkowników</td></tr>
+  </table>
+  <p style="margin-top:28px"><code>uv run python -m riskminer demo &amp;&amp; uv run streamlit run app.py</code></p>
+  <p class="muted" style="font-size:18px">Migawka bazy z 18 miesięcy ogłoszeń. Pobieranie na żywo: <code>python -m riskminer ingest --from … --to …</code>. 42 testy automatyczne.</p>
+  <div class="foot"><span>Źródła, biblioteki i narzędzia: ZRODLA-I-CYTOWANIA.md</span><span>10/10</span></div>
+</section>
+
+</body>
+</html>

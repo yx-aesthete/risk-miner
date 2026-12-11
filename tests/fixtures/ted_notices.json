@@ -1,0 +1,306 @@
+[
+ {
+  "place-of-performance": [
+   "PL518",
+   "POL"
+  ],
+  "notice-type": "can-standard",
+  "publication-number": "863-2025",
+  "classification-cpv": [
+   "90000000",
+   "90000000",
+   "45000000",
+   "45100000",
+   "45110000",
+   "45111291",
+   "45200000",
+   "45231100",
+   "45231300",
+   "45231500",
+   "45232152",
+   "45232410",
+   "45232411",
+   "45232421",
+   "45232422",
+   "45232423",
+   "45232424",
+   "45232451",
+   "45233120",
+   "45252100",
+   "45252127",
+   "45252130",
+   "45252140",
+   "45252200",
+   "45300000",
+   "45310000",
+   "45330000",
+   "45331000",
+   "45400000",
+   "48000000",
+   "71000000",
+   "71247000",
+   "71248000",
+   "71320000",
+   "71354000",
+   "45340000"
+  ],
+  "contract-conclusion-date": [
+   "2022-12-21+01:00"
+  ],
+  "buyer-name": {
+   "pol": [
+    "Gmina Czernica",
+    "Zakład Gospodarki Komunalnej Czernica Sp. z o.o."
+   ]
+  },
+  "publication-date": "2025-01-02+01:00",
+  "winner-name": {
+   "pol": [
+    "Suez Woda Sp. z o.o."
+   ]
+  },
+  "organisation-identifier-buyer": [
+   "931934986",
+   "366610918"
+  ],
+  "notice-title": {
+   "pol": "Polska – Usługi odbioru ścieków, usuwania odpadów, czyszczenia/sprzątania i usługi ekologiczne – Budowa i eksploatacja oczyszczalni ścieków w Gminie Czernica"
+  },
+  "total-value": 203400000
+ },
+ {
+  "place-of-performance": [
+   "PL22A",
+   "POL",
+   "PL22A",
+   "POL"
+  ],
+  "notice-type": "cn-standard",
+  "publication-number": "1383-2025",
+  "classification-cpv": [
+   "45000000",
+   "45110000",
+   "45216110",
+   "45100000",
+   "45200000",
+   "45430000",
+   "45450000",
+   "45113000",
+   "45111200",
+   "45262300",
+   "45262310",
+   "45262522",
+   "45324000",
+   "45261200",
+   "45442100",
+   "45421000",
+   "45260000",
+   "45220000",
+   "45262100",
+   "45320000",
+   "45321000",
+   "45300000",
+   "45330000",
+   "45332000",
+   "45343000",
+   "45331000",
+   "45232140",
+   "45310000",
+   "45311000",
+   "45314300",
+   "31520000",
+   "45316100",
+   "45232310",
+   "45230000",
+   "45231400",
+   "45231300",
+   "45000000"
+  ],
+  "buyer-name": {
+   "pol": [
+    "Komenda Wojewódzka Policji w Katowicach"
+   ]
+  },
+  "publication-date": "2025-01-02+01:00",
+  "organisation-identifier-buyer": [
+   "6340137913"
+  ],
+  "notice-title": {
+   "pol": "Polska – Roboty budowlane – Budowa nowej siedziby Komendy Miejskiej Policji w Katowicach - realizacja"
+  }
+ },
+ {
+  "place-of-performance": [
+   "PL22A",
+   "POL",
+   "PL22A",
+   "POL"
+  ],
+  "notice-type": "cn-standard",
+  "publication-number": "1436-2025",
+  "classification-cpv": [
+   "45000000",
+   "45233100",
+   "45100000",
+   "45110000",
+   "45112000",
+   "45200000",
+   "45220000",
+   "45221000",
+   "45230000",
+   "45231000",
+   "45232000",
+   "45233000",
+   "45231400",
+   "45231300",
+   "45112710",
+   "45232410",
+   "45112100",
+   "34922100",
+   "32570000",
+   "45310000",
+   "77300000",
+   "45221121",
+   "45221110",
+   "71351914",
+   "45000000",
+   "45100000",
+   "45110000",
+   "45233100",
+   "45112000",
+   "45200000",
+   "45220000",
+   "45221000",
+   "45230000",
+   "45231000",
+   "45232000",
+   "45233000",
+   "45231400",
+   "45231300",
+   "45112710",
+   "45232410",
+   "45112100",
+   "34922100",
+   "32570000",
+   "45310000",
+   "77300000",
+   "45221121",
+   "45221110",
+   "71351914"
+  ],
+  "buyer-name": {
+   "pol": [
+    "Generalna Dyrekcja Dróg Krajowych i Autostrad"
+   ]
+  },
+  "publication-date": "2025-01-02+01:00",
+  "organisation-identifier-buyer": [
+   "REGON: 01751157500050"
+  ],
+  "notice-title": {
+   "pol": "Polska – Roboty budowlane – BUDOWA OBWODNICY MIEJSCOWOŚCI SZCZEKOCINY I GOLENIOWY W CIĄGU DROGI KRAJOWEJ NR 78"
+  }
+ },
+ {
+  "place-of-performance": [
+   "PL418",
+   "POL",
+   "PL418",
+   "POL"
+  ],
+  "notice-type": "can-standard",
+  "publication-number": "1741-2025",
+  "classification-cpv": [
+   "45231300",
+   "45100000",
+   "45110000",
+   "45233120",
+   "45200000",
+   "45231300",
+   "45231300",
+   "45100000",
+   "45110000",
+   "45233120",
+   "45200000",
+   "45200000",
+   "45231300"
+  ],
+  "contract-conclusion-date": [
+   "2024-12-03+01:00"
+  ],
+  "buyer-name": {
+   "pol": [
+    "AQUANET S.A."
+   ]
+  },
+  "publication-date": "2025-01-02+01:00",
+  "winner-name": {
+   "pol": [
+    "KANSYSTEM Sp. z o.o."
+   ]
+  },
+  "organisation-identifier-buyer": [
+   "7770003274"
+  ],
+  "notice-title": {
+   "pol": "Polska – Roboty budowlane w zakresie budowy wodociągów i rurociągów do odprowadzania ścieków – Budowa sieci kanalizacji sanitarnej w ul. Szymanowskiego w Luboniu (5-02-15-223-1)"
+  },
+  "total-value": 281109.18
+ },
+ {
+  "place-of-performance": [
+   "PL711",
+   "POL"
+  ],
+  "notice-type": "can-modif",
+  "publication-number": "1803-2025",
+  "classification-cpv": [
+   "45000000",
+   "45246000",
+   "45230000",
+   "45220000",
+   "45314310",
+   "45200000",
+   "45231300",
+   "45314000",
+   "31620000",
+   "71322000",
+   "45316200",
+   "45240000",
+   "45234125",
+   "45210000",
+   "45100000",
+   "45234116",
+   "45231000",
+   "45233000",
+   "45234113",
+   "45255600",
+   "45234000",
+   "45234124",
+   "45232140",
+   "45221110",
+   "45231400",
+   "45234100",
+   "45231220",
+   "45234122",
+   "71321000",
+   "45221120"
+  ],
+  "contract-conclusion-date": [
+   "2017-12-28+01:00"
+  ],
+  "buyer-name": {
+   "pol": [
+    "PKP Polskie Linie Kolejowe S.A."
+   ]
+  },
+  "publication-date": "2025-01-03+01:00",
+  "organisation-identifier-buyer": [
+   "113-23-16-427"
+  ],
+  "notice-title": {
+   "pol": "Polska – Roboty budowlane – Opracowanie dokumentacji projektowej oraz realizacja robót budowlanych w formule „Projektuj i Buduj”wramach projektu POIiŚ 5.1-15 „Udrożnienie Łódzkiego Węzła Kolejowego (TEN-T), etap II, odcinek ŁódźFabryczna – Łódź Kaliska/ Łódź Żabieniec”."
+  },
+  "total-value": 1293000000
+ }
+]

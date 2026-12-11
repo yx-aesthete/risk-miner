@@ -1,0 +1,14 @@
+.env
+.env.*
+node_modules/
+.venv/
+__pycache__/
+data/raw/
+*.log
+.DS_Store
+data/*.sqlite
+data/export/
+data/logs/
+data/*.sqlite-wal
+data/*.sqlite-shm
+!data/demo/*.gz

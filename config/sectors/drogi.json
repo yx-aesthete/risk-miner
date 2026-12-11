@@ -1,0 +1,50 @@
+{
+  "code": "drogi",
+  "name": "Drogi i ulice (przykład drugiego sektora)",
+  "cpv_prefixes": [
+    "45233",
+    "45221",
+    "45232130",
+    "45316"
+  ],
+  "keywords": [
+    "drogi",
+    "ulicy",
+    "chodnik",
+    "ścieżki rowerowej",
+    "mostu",
+    "skrzyżowania"
+  ],
+  "core_keywords": [
+    "drog",
+    "ulic",
+    "chodnik",
+    "ścieżk",
+    "obwodnic",
+    "most",
+    "wiadukt",
+    "rond",
+    "skrzyżowan",
+    "nawierzchni",
+    "parking"
+  ],
+  "exclude_keywords": [
+    "utrzymani",
+    "zimowe",
+    "odśnieżan",
+    "konserwac",
+    "czyszczeni"
+  ],
+  "building_keywords": [
+    "szkoł",
+    "przedszkol",
+    "budynk",
+    "hali "
+  ],
+  "features": [
+    "dlugosc_km",
+    "klasa_drogi",
+    "wartosc_umowy",
+    "okres_realizacji_mies"
+  ]
+}
